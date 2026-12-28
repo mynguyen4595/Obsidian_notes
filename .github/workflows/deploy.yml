@@ -18,8 +18,6 @@ jobs:
         with:
           fetch-depth: 0
       - uses: quartz-community/action@v1
-        with:
-          content: content
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
