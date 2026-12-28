@@ -1,5 +1,4 @@
 name: Deploy Obsidian Notes (Quartz)
-
 on:
   push:
     branches:
